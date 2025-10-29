@@ -756,16 +756,9 @@ footer {
     max-width: 100%;
 }
 
-.footer-bottom {
-    background-color: var(--dark-blue);
-    padding: 20px 0;
-}
 
-.footer-bottom .container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
+
+
 
 /* Animations */
 @keyframes slideInLeft {
@@ -853,6 +846,59 @@ footer {
         grid-template-columns: 1fr;
     }
 
+
+}
+
+
+
+
+
+
+
+
+.footer-bottom {
+    background-color: var(--dark-blue);
+    padding: 5px 0;
+}
+
+.footer-bottom .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-logos p {
+    margin: 0; 
+    color: #a7b3c2; 
+    font-size: 1rem;
+}
+
+.card-logos {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.card-logos i {
+    font-size: 28px;
+    color: #a7b3c2;
+    transition: color 0.3s ease;
+}
+
+.card-logos .fa-cc-visa {
+    color: #fff;
+}
+
+.card-logos .fa-cc-mastercard {
+    color: #fff;
+}
+
+.card-logos .fa-bitcoin {
+    color: #f7931a;
+}
+
+
+@media (max-width: 768px) {
     .footer-bottom .container {
         flex-direction: column;
         gap: 15px;
